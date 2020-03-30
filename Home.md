@@ -16,15 +16,16 @@
 <img src="https://i.ibb.co/c37tCZ0/image.png" alt="image" border="0"><img src="https://i.ibb.co/wQJ8dQk/image.png" alt="image" border="0"><img src="https://i.ibb.co/cDH42jR/image.png" alt="image" border="0"><img src="https://i.ibb.co/MR9b4PD/image.png" alt="image" border="0"><img src="https://i.ibb.co/L6cNR8D/image.png" alt="image" border="0"><img src="https://i.ibb.co/Sc8tQH9/image.png" alt="image" border="0">
 </div>
 
-## 记账页面
-记账页面分为标签，备注，输入盘
+* ## 记账页面
+记账页面分为标签，备注，支出收入选择器，输入盘
+
 代码如下：
 
 <div align="center">
 <img src="https://i.ibb.co/3RyZW0P/image.png" alt="image" border="0">
 </div>
 
-## 标_签页面_
-## 账单页面
-### 编辑标签页面
-### 编辑账单页面
+* ## 标签页面
+* ## 账单页面
+* ## 编辑标签页面
+* ## 编辑账单页面
