@@ -22,6 +22,26 @@
 
 <img src="https://i.ibb.co/PhJB0QB/image.png" alt="image" border="0">
 
+而需要在该页面做出的操作是记录当前UI里面的用户输入的数据，给定初始数据如下
+~~~TypeScript
+  record: RecordItem = {
+    tags: [],
+    notes: "",
+    type: "-",
+    amount: 0
+  };
+
+  saveRecord() {
+    if (this.record.tags.length === 0) {
+      return window.alert("请选择一个标签");
+    }
+    this.$store.commit("addRecord", this.record);
+    this.record.notes = "";
+    window.alert("已保存");
+  }
+~~~
+使用`.sycn`修饰符将用户的数据记录在record里面，当用户点击提交时，从store里调取save方法，将记录保存入数据库里面，这样就做到了存储数据
+
 * ## 标签页面
 kkkk
 
