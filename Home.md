@@ -20,16 +20,12 @@
 
 记账页面分为标签，备注，支出收入选择器，输入盘
 
-<div align="center">
 <img src="https://i.ibb.co/PhJB0QB/image.png" alt="image" border="0">
-<div>
 
 * ## 标签页面
 kkkk
 
-<div align="center">
 <img src="https://i.ibb.co/SsmDKcK/image.png" alt="image" border="0">
-<div>
 
 * ## 账单页面
 
