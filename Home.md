@@ -13,8 +13,9 @@
 # 页面布局
 
 <div align="center">
-<img src="https://ibb.co/3FnZsyC" height="300px" alt="" >
+<img src="https://i.ibb.co/HPj82DH/image.png" alt="image" border="0">
 </div>
+
 ## 记账页面
 第三方规范> 急急急
 ## 标_签页面_
