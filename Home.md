@@ -22,7 +22,7 @@
 
 <img src="https://i.ibb.co/PhJB0QB/image.png" alt="image" border="0">
 
-而需要在该页面做出的操作是记录当前UI里面的用户输入的数据，给定初始数据如下
+而需要在该页面做出的操作是**记录当前UI里面的用户输入的数据**，给定初始数据如下
 ~~~TypeScript
   record: RecordItem = {
     tags: [],
@@ -40,14 +40,14 @@
     window.alert("已保存");
   }
 ~~~
-使用`.sycn`修饰符将用户的数据记录在record里面，当用户点击提交时，通过VueX方法存**封装对数据的操作**，调取store里的save方法将记录保存入数据库里面，这样就做到了存储数据；另外需要对numberPad里的**数据进行格式转换，输出位数限制**，支出收入选择器切换时`scss`样式也要随选择改变，选择一个标签后该标签高亮且只能选择一个标签的`TypeScript`控制。
+使用`.sycn`修饰符将用户的数据记录在record里面，当用户点击提交时，通过`VueX`方法存**封装对数据的操作**，调取store里的save方法将记录保存入数据库里面，这样就做到了存储数据；另外需要对numberPad里的**数据进行格式转换，输出位数限制**，支出收入选择器切换时`scss`样式也要随选择改变，选择一个标签后该标签高亮且只能选择一个标签的`TypeScript`控制。
 
 * ## 标签页面
 标签页面设计的初衷是方便用户直观的查看自己的标签并且获取管理标签的入口。
 
 <img src="https://i.ibb.co/SsmDKcK/image.png" alt="image" border="0">
 
-需要遍历当前用户已有的标签，引用Icon，通过`svg-loader`解析Icon里的Svg，当用户点击新增标签即通过`VueRouter`以PWA的形式跳转到新增标签页。
+需要遍历当前用户已有的标签，引用Icon，通过`svg-loader`解析Icon里的Svg，当用户点击新增标签即通过`VueRouter`以**PWA的形式**跳转到新增标签页。
 
 * ## 账单页面
 
@@ -61,7 +61,7 @@
 
 <img src="https://i.ibb.co/zxC9j8V/image.png" alt="image" border="0">
 
-技术难点：需要获取、监听已有的Tags，避免用户添加的标签重复，并且返回时需要自动保存用户添加的标签及对应的Icon
+技术难点：需要获取、监听已有的Tags，**避免用户添加的标签重复**，并且返回时需要**自动保存用户添加的标签**及对应的Icon
 
 * ## 编辑标签页面
 方便用户快速修改或删除该项标签
@@ -73,7 +73,7 @@
 
 <img src="https://i.ibb.co/wcWwKYJ/image.png" alt="image" border="0">
 
-技术难点：由于历史记录是提取的recordList里面的部分数据，并且有格式上的变化，所以获取对应记录数据的过程就较复杂，于是重新设立需要拿到的数据样式表。
+技术难点：由于历史记录是**提取的recordList里面的部分数据**，并且有格式上的变化，所以获取对应记录数据的过程就较复杂，于是重新设立需要拿到的数据样式表。
 ~~~TypeScript
 currentRecord: {
     tag: string;
