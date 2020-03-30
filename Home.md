@@ -13,7 +13,7 @@
 # 页面布局
 
 <div align="center">
-<img src="https://i.ibb.co/HPj82DH/image.png" alt="image" border="0">
+<img src="https://i.ibb.co/prZtnQM/image.png" alt="image" border="0"><img src="https://i.ibb.co/5jWkXJ5/image.png" alt="image" border="0"><img src="https://i.ibb.co/c37tCZ0/image.png" alt="image" border="0"><img src="https://i.ibb.co/cDH42jR/image.png" alt="image" border="0"><img src="https://i.ibb.co/Sc8tQH9/image.png" alt="image" border="0">
 </div>
 
 ## 记账页面
