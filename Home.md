@@ -18,26 +18,37 @@
 
 * ## 记账页面
 记账页面分为标签，备注，支出收入选择器，输入盘
+
 <div align="center">
 <img src="https://i.ibb.co/PhJB0QB/image.png" alt="image" border="0">
 <div>
+
 * ## 标签页面
+
 <div align="center">
 <img src="https://i.ibb.co/SsmDKcK/image.png" alt="image" border="0">
 <div>
+
 * ## 账单页面
+
 <div align="center">
 <img src="https://i.ibb.co/FBFf9yn/image.png" alt="image" border="0">
 <div>
+
 * ## 新增标签页面
+
 <div align="center">
 <img src="https://i.ibb.co/zxC9j8V/image.png" alt="image" border="0">
 <div>
+
 * ## 编辑标签页面
+
 <div align="center">
 <img src="https://i.ibb.co/G9Z6z9k/image.png" alt="image" border="0">
 </div>
+
 * ## 编辑账单页面
+
 <div align="center">
 <img src="https://i.ibb.co/wcWwKYJ/image.png" alt="image" border="0">
 </div>
