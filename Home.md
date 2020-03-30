@@ -21,7 +21,7 @@
 代码如下：
 
 <div align="center">
-<img src="https://github.com/zhang4417/bookkeeper-website/blob/gh-pages/erWeiMa.png" height="300px" alt="使用手机扫描二维码打开效果更好" >
+<img src="https://i.ibb.co/3RyZW0P/image.png" alt="image" border="0">
 </div>
 
 ## 标_签页面_
