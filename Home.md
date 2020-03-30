@@ -17,7 +17,37 @@
 </div>
 
 ## 记账页面
-第三方规范> 急急急
+记账页面分为标签，备注，输入盘
+代码如下：
+~~~
+<template>
+  <div>
+    <Layout prefix="layout">
+      <NumberPad :value.sync="record.amount" @saveRecord="saveRecord()" />
+      <Tabs :dataSource="typeList" :value.sync="record.type" classPrefix="type" />
+      <Notes fileName="备注" placeholder="请在这里输入备注" :inputValue.sync="record.notes" />
+      <Tags @update:value="onchangeTags" />
+    </Layout>
+  </div>
+</template>
+
+<script lang="ts">
+import Vue from "vue";
+import NumberPad from "@/components/Money/NumberPad.vue";
+import Tabs from "@/components/Tabs.vue";
+import Notes from "@/components/Notes.vue";
+import Tags from "@/components/Money/Tags.vue";
+import { Component } from "vue-property-decorator";
+@Component({
+  components: { Tags, Notes, Tabs, NumberPad },
+  computed: {
+    recordList() {
+      return this.$store.state.recordList;
+    }
+  }
+})
+export default class Money extends Vue {}
+~~~
 ## 标_签页面_
 ## 账单页面
 ### 编辑标签页面
