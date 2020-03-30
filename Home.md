@@ -13,7 +13,7 @@
 # 页面布局
 
 <div align="center">
-<img src="https://i.ibb.co/MR9b4PD/image.png" alt="image" border="0"><img src="https://i.ibb.co/Sc8tQH9/image.png" alt="image" border="0"><img src="https://i.ibb.co/c37tCZ0/image.png" alt="image" border="0"><img src="https://i.ibb.co/cDH42jR/image.png" alt="image" border="0"><img src="https://i.ibb.co/Sc8tQH9/image.png" alt="image" border="0"><img src="https://i.ibb.co/wQJ8dQk/image.png" alt="image" border="0">
+<img src="https://i.ibb.co/MR9b4PD/image.png" alt="image" border="0"><img src="https://i.ibb.co/L6cNR8D/image.png" alt="image" border="0"><img src="https://i.ibb.co/c37tCZ0/image.png" alt="image" border="0"><img src="https://i.ibb.co/cDH42jR/image.png" alt="image" border="0"><img src="https://i.ibb.co/Sc8tQH9/image.png" alt="image" border="0"><img src="https://i.ibb.co/wQJ8dQk/image.png" alt="image" border="0">
 </div>
 
 ## 记账页面
