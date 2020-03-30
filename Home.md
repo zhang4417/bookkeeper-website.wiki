@@ -3,7 +3,7 @@
 **使用手机扫描二维码，打开效果更好!**
 
 <div align="center">
-<img src="https://github.com/zhang4417/bookkeeper-website/blob/gh-pages/erWeiMa.png" height="300px" alt="使用手机扫描二维码打开效果更好" >
+<img src="https://github.com/zhang4417/bookkeeper-website/blob/gh-pages/erWeiMa.png" height="300px" alt="" >
 </div>
 
   [预览地址](https://github.com/zhang4417/bookkeeper-website/) [源码预览](https://github.com/zhang4417/bookkeeper)
@@ -17,6 +17,7 @@
 </div>
 
 * ## 记账页面
+
 记账页面分为标签，备注，支出收入选择器，输入盘
 
 <div align="center">
