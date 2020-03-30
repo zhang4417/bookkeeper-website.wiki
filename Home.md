@@ -6,7 +6,7 @@
 <img src="https://github.com/zhang4417/bookkeeper-website/blob/gh-pages/erWeiMa.png" height="300px" alt="" >
 </div>
 
-  [预览地址](https://github.com/zhang4417/bookkeeper-website/) [源码预览](https://github.com/zhang4417/bookkeeper)
+  [预览地址](https://zhanghang.monster/bookkeeper-website/#/money) [源码预览](https://github.com/zhang4417/bookkeeper)
 * ## 项目介绍
 这是一款基于Vue和vue/cli的快速记账项目，包括记账页面，标签页面，统计页面，编辑标签页面，编辑账单页面。下面是每个页面的陈列。
 ***
