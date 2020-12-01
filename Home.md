@@ -3,7 +3,7 @@
 **使用手机扫描二维码，打开效果更好!**
 
 <div align="center">
-<img src="https://github.com/zhang4417/bookkeeper-website/blob/gh-pages/erWeiMa.png" height="300px" alt="" >
+<img src="https://i.ibb.co/xLk6qJc/qrCode.png" alt="qrCode" border="0">
 </div>
 
   [预览地址](https://zhanghang.monster/bookkeeper-website/#/money) [源码预览](https://github.com/zhang4417/bookkeeper)
